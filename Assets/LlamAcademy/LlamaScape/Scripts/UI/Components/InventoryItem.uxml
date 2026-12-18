@@ -1,0 +1,12 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="background-image" data-source-type="LlamAcademy.LlamaScape.Items.ItemSO, Assembly-CSharp" style="flex-grow: 1; width: 100%; height: 100%; padding: 0;">
+        <ui:Label text="1" name="count" picking-mode="Ignore" class="hidden" style="margin: 0; padding: 0 5px;">
+            <Bindings>
+                <ui:DataBinding property="text" data-source-path="_Count_k__BackingField" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:Label>
+        <Bindings>
+            <LlamAcademy.LlamaScape.Items.Bindings.ItemCountSpriteBinding property="style.backgroundImage" update-trigger="OnSourceChanged"/>
+        </Bindings>
+    </ui:VisualElement>
+</ui:UXML>

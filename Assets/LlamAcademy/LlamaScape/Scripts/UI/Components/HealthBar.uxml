@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Components/HealthBar.uss?fileID=7433441132597879392&amp;guid=dd0f141fc8825abc0af5b8097f492fbd&amp;type=3#HealthBar"/>
+    <ui:VisualElement picking-mode="Ignore" name="background">
+        <ui:VisualElement picking-mode="Ignore" name="fill"/>
+    </ui:VisualElement>
+</ui:UXML>

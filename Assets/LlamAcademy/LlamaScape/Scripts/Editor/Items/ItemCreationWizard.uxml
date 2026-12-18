@@ -1,0 +1,13 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <Style src="project://database/Assets/LlamAcademy/LlamaScapeScape/Scripts/Editor/Editor%20Styles.uss?fileID=7433441132597879392&amp;guid=2c82bc384923a6c4fa5d949a85d1a9cb&amp;type=3#Editor Styles"/>
+    <ui:VisualElement>
+        <ui:Label text="Select Template Item to Quickstart" class="text-lg" style="padding-top: 8px;"/>
+        <uie:ObjectField name="template-field" type="LlamAcademy.LlamaScape.Items.ItemSO, Assembly-CSharp" label="Existing Item Template"/>
+        <ui:VisualElement class="hr"/>
+        <ui:Label text="Build the Item" class="text-lg"/>
+        <uie:InspectorElement name="inspector"/>
+        <ui:VisualElement class="hr"/>
+        <ui:TextField name="folder-name" label="Parent Folder Path"/>
+        <ui:Button name="create-item" text="Create Item"/>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,29 @@
+#progress-bar {
+    background-color: black;
+    padding: 1px;
+    margin: 0 2px 0 2px;
+}
+
+#progress-bar #progress-bar__fill {
+    height: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+#current-xp {
+    padding: 0 2px 0 40px;
+    margin: 0;
+    height: 40px;
+    color: white;
+    -unity-text-align: middle-right;
+}
+
+#skill-icon {
+    height: 40px;
+    width: 40px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+}

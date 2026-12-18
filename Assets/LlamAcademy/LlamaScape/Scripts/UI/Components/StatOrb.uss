@@ -1,0 +1,72 @@
+#text-container {
+    height: 30px;
+    align-self: flex-end;
+    background-color: saddlebrown;
+    margin-bottom: 1px;
+    flex-grow: 1;
+}
+
+#text-container Label {
+    -unity-text-align: middle-left;
+    padding: 0;
+    padding-left: 6px;
+    margin: 2px;
+    margin-right: 0px;
+    height: 26px;
+    background-color: rgb(160, 100, 65);
+}
+
+#orb {
+    background-color: saddlebrown;
+    align-items: flex-end;
+    justify-content: flex-end;
+    border-radius: 100%;
+    height: 45px;
+    width: 45px;
+    margin-left: -10px;
+    overflow: hidden;
+}
+
+#orb #icon {
+    height: 75%;
+    width: 75%;
+    top: 12.5%;
+    left: 12.5%;
+    position: absolute;
+}
+
+#orb #fill {
+    width: 100%;
+}
+
+#radial-fill {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    --radial-border-width: 2;
+}
+
+/* looks like OSRS uses gradients. USS gradients may be supported in 6.7 without using custom mesh API or shader */
+.stat-orb--hitpoints #fill {
+    background-color: rgb(144, 0, 0);
+}
+
+.stat-orb--hitpoints #radial-fill {
+    --radial-border-color: rgb(255, 0, 0);
+}
+
+.stat-orb--run-energy #fill {
+    background-color: grey;
+}
+
+.stat-orb--run-energy #icon {
+    -unity-background-image-tint-color: rgb(160, 82, 45);
+}
+
+.stat-orb--run-energy.stat-orb--active #fill {
+    background-color: rgb(255, 235, 4);
+}
+
+.stat-orb--run-energy.stat-orb--active #icon {
+    -unity-background-image-tint-color: rgb(255, 235, 4);
+}

@@ -1,0 +1,25 @@
+﻿.equipment-slot {
+    height: 55px;
+    width: 55px;
+    background-color: saddlebrown;
+    border-radius: 5px;
+    border-color: black;
+    border-width: 1px;
+}
+
+.equipment-slot.empty {
+    -unity-background-image-tint-color: rgba(50, 50, 50, 1);
+    background-color: rgb(50, 50, 50);
+}
+
+.worn-equipment__button {
+    height: 70px;
+    width: 70px;
+    border-color: black;
+    background-color: brown;
+    border-radius: 5px;
+}
+
+#context-menu {
+    position: absolute;
+}

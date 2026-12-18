@@ -1,0 +1,15 @@
+.panel-button {
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    margin: 0;
+    border-width: 1px;
+    border-color: rgb(50, 50, 50);
+    border-radius: 10px;
+    background-color: rgb(120, 100, 81);
+}
+
+#icon {
+    width: 100%;
+    height: 100%;
+}

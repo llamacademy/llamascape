@@ -1,0 +1,50 @@
+<ui:UXML xmlns:us="LlamAcademy.LlamaScape.UI.Components" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Inventory/InventoryPanel.uss?fileID=7433441132597879392&amp;guid=9437438ca3374e278448bfd2986a07cc&amp;type=3#InventoryPanel"/>
+    <ui:VisualElement class="inventory-wrapper">
+        <ui:VisualElement name="row-1" class="row">
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="row-2" class="row">
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="row-3" class="row">
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="row-4" class="row">
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="row-5" class="row">
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="row-6" class="row">
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="row-7" class="row">
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+            <us:InventoryItem name="item"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="inventory-panel__context-menu" class="context-menu" picking-mode="Ignore" style="visibility: hidden; translate: -50% -100%;">
+        <ui:Label picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

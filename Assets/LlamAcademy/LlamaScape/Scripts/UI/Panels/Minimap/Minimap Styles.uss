@@ -1,0 +1,61 @@
+#compass-container {
+    border-radius: 100%;
+    height: 45px;
+    width: 45px;
+    background-color: saddlebrown;
+    top: 5px;
+    left: 5px;
+    position: absolute;
+}
+
+#compass {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    background-image: url("/Assets/LlamAcademy/LlamaScape/Sprites/Compass.png") ;
+}
+
+#health-container {
+    height: 50px;
+    width: 80px;
+    position: absolute;
+    top: 55px;
+    left: -52px;
+}
+
+#prayer-container {
+    height: 50px;
+    width: 80px;
+    top: 100px;
+    left: -55px;
+    position: absolute;
+}
+
+#run-energy-container {
+    height: 50px;
+    width: 80px;
+    top: 145px;
+    left: -48px;
+    position: absolute;
+}
+
+#special-attack-container {
+    height: 50px;
+    width: 80px;
+    top: 185px;
+    left: -25px;
+    position: absolute;
+}
+
+#minimap-visualization {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 240px;
+    width: 240px;
+    border-radius: 100%;
+    background-color: rgb(100, 100, 100);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

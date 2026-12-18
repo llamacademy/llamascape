@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbbc6beb0e0243bda1a0c5cf7834663f, type: 3}
+  m_Name: Bronze Axe
+  m_EditorClassIdentifier: Assembly-CSharp::LlamAcademy.OSRS.Items.ItemScriptableObject
+  <Id>k__BackingField: 1001
+  <Name>k__BackingField: Bronze Axe
+  <ItemType>k__BackingField: {fileID: 11400000, guid: e90ec6e150d71204ebc0254862551755, type: 2}
+  <StackCountMaps>k__BackingField:
+  - <Icon>k__BackingField: {fileID: 21300000, guid: a50aa657da7c1714098a26a4eb7a8891, type: 3}
+    <GroundPrefab>k__BackingField: {fileID: 5881915618398937740, guid: 0c80a60ed1505764499d5efe383fd7ae, type: 3}
+    <MaxCount>k__BackingField: 999999999
+  <IsStackable>k__BackingField: 0
+  <Count>k__BackingField: 1
+  <IsDroppable>k__BackingField: 1
+  <EquipSlot>k__BackingField: 5
+  <GoldValue>k__BackingField: 16
+  <GatherExperience>k__BackingField: 25
+  <ToolAnimationParameter>k__BackingField: Woodcutting
+  ContextActions:
+  - <Text>k__BackingField: Wield {0}
+    <Priority>k__BackingField: 11
+    <Action>k__BackingField: 4
+  - <Text>k__BackingField: Use {0}
+    <Priority>k__BackingField: 10
+    <Action>k__BackingField: 2
+  - <Text>k__BackingField: Drop {0}
+    <Priority>k__BackingField: 9
+    <Action>k__BackingField: 6
+  - <Text>k__BackingField: Examine {0}
+    <Priority>k__BackingField: 8
+    <Action>k__BackingField: 1
+  - <Text>k__BackingField: Cancel
+    <Priority>k__BackingField: 0
+    <Action>k__BackingField: 8
+  WornContextActions:
+  - <Text>k__BackingField: Unequip {0}
+    <Priority>k__BackingField: 10
+    <Action>k__BackingField: 5
+  - <Text>k__BackingField: Examine {0}
+    <Priority>k__BackingField: 9
+    <Action>k__BackingField: 1
+  - <Text>k__BackingField: Cancel
+    <Priority>k__BackingField: 0
+    <Action>k__BackingField: 8
+  <ExamineText>k__BackingField: A woodcutter's axe.
+  <EquippedPrefab>k__BackingField: {fileID: 3160284198995202122, guid: d9f8b79a828181b4985390f6b5497769, type: 3}
+  <StatBonuses>k__BackingField:
+    StabAttack: -2
+    SlashAttack: 4
+    CrushAttack: 2
+    RangedAttack: 0
+    StabDefense: 0
+    SlashDefense: 1
+    CrushDefense: 0
+    RangedDefense: 0
+    MagicDefense: 0
+    MeleeStrength: 5
+    RangedStrength: 0
+    MagicAttack: 0
+    MagicStrength: 0
+    Prayer: 0
+  <AttackSpeed>k__BackingField: 4
+  <AttackRange>k__BackingField: 1
+  <AttackAnimationParameter>k__BackingField: AxeSlash
+  <RangedProjectile>k__BackingField: {fileID: 0}
+  <ProjectileMoveSpeed>k__BackingField: 0
+  <RangedAttackType>k__BackingField: 0

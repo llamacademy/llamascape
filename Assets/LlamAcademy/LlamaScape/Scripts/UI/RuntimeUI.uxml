@@ -1,0 +1,62 @@
+<ui:UXML xmlns:us="LlamAcademy.LlamaScape.UI.Components" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="AccountPanel" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Account/AccountPanel.uxml?fileID=9197481963319205126&amp;guid=57271cdae46ce9e418bb1da68cb87735&amp;type=3#AccountPanel"/>
+    <ui:Template name="AttackStylePanel" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Attack%20Style/AttackStylePanel.uxml?fileID=9197481963319205126&amp;guid=085f360fd879e1d4eab5d244f3925cd6&amp;type=3#AttackStylePanel"/>
+    <ui:Template name="EmotesPanel" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Emotes/EmotesPanel.uxml?fileID=9197481963319205126&amp;guid=c9b232d3dace7404cb8eb3e544835280&amp;type=3#EmotesPanel"/>
+    <ui:Template name="FriendsPanel" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Friends/FriendsPanel.uxml?fileID=9197481963319205126&amp;guid=5111348aadd458b438a1b337d901b248&amp;type=3#FriendsPanel"/>
+    <ui:Template name="GroupingPanel" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Grouping/GroupingPanel.uxml?fileID=9197481963319205126&amp;guid=c5ab9ffc4a75cf84d9f9bf7ade967e8a&amp;type=3#GroupingPanel"/>
+    <ui:Template name="InventoryPanel" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Inventory/InventoryPanel.uxml?fileID=9197481963319205126&amp;guid=f839a679373e93b43a294290c3e41136&amp;type=3#InventoryPanel"/>
+    <ui:Template name="Minimap" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Minimap/Minimap.uxml?fileID=9197481963319205126&amp;guid=112c682570d189b4fa97ec709c822dd8&amp;type=3#Minimap"/>
+    <ui:Template name="MusicPanel" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Music/MusicPanel.uxml?fileID=9197481963319205126&amp;guid=3794987f5107fcf42b0c53c2e769be69&amp;type=3#MusicPanel"/>
+    <ui:Template name="PrayersPanel" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Prayers/PrayersPanel.uxml?fileID=9197481963319205126&amp;guid=a04ce15e90b51f94595f6d4f44e22102&amp;type=3#PrayersPanel"/>
+    <ui:Template name="QuestsPanel" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Quests/QuestsPanel.uxml?fileID=9197481963319205126&amp;guid=4993853627dc78c4c996c7b2caa00fd3&amp;type=3#QuestsPanel"/>
+    <ui:Template name="SettingsPanel" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Settings/SettingsPanel.uxml?fileID=9197481963319205126&amp;guid=2c0c301c21d837b4e9f3ceed66da0d42&amp;type=3#SettingsPanel"/>
+    <ui:Template name="SpellbookPanel" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Spellbook/SpellbookPanel.uxml?fileID=9197481963319205126&amp;guid=94bde018e519fa24a8eed3c2e6a6f9a7&amp;type=3#SpellbookPanel"/>
+    <ui:Template name="StatsPanel" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Stats/StatsPanel.uxml?fileID=9197481963319205126&amp;guid=05f8c5eeec7d47f4d878ffd59e9abd18&amp;type=3#StatsPanel"/>
+    <ui:Template name="WornEquipmentPanel" src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Worn%20Equipment/WornEquipmentPanel.uxml?fileID=9197481963319205126&amp;guid=fb4533dfe8b7ca04dadbb68dd70fd6e4&amp;type=3#WornEquipmentPanel"/>
+    <Style src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/RuntimeStyles.uss?fileID=7433441132597879392&amp;guid=ad74da93d7853b148afc957d7c6b3abb&amp;type=3#RuntimeStyles"/>
+    <ui:Instance name="minimap" template="Minimap" style="position: absolute; top: 0; height: 250px; width: 250px; right: 0;"/>
+    <ui:VisualElement name="click-indicator" picking-mode="Ignore" class="click-indicator" style="opacity: 0; transform-origin: left top;"/>
+    <ui:VisualElement name="hover-action" picking-mode="Ignore" class="hidden" style="position: absolute; top: 0; left: 0;">
+        <ui:Label style="color: #ffffff" picking-mode="Ignore"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="panel-container" picking-mode="Ignore" style="position: absolute; bottom: 0; right: 0;">
+        <ui:VisualElement name="panel-display" picking-mode="Ignore" class="hidden">
+            <ui:Instance name="account-panel" template="AccountPanel" picking-mode="Ignore" class="hidden" style="height: 100%; width: 100%;"/>
+            <ui:Instance name="attack-style-panel" template="AttackStylePanel" picking-mode="Ignore" class="hidden" style="height: 100%; width: 100%;"/>
+            <ui:Instance name="emotes-panel" template="EmotesPanel" picking-mode="Ignore" class="hidden" style="height: 100%; width: 100%;"/>
+            <ui:Instance name="friends-panel" template="FriendsPanel" picking-mode="Ignore" class="hidden" style="height: 100%; width: 100%;"/>
+            <ui:Instance name="grouping-panel" template="GroupingPanel" picking-mode="Ignore" class="hidden" style="height: 100%; width: 100%;"/>
+            <ui:Instance name="inventory-panel" template="InventoryPanel" picking-mode="Ignore" class="hidden" style="height: 100%; width: 100%;"/>
+            <ui:Instance name="music-panel" template="MusicPanel" picking-mode="Ignore" class="hidden" style="height: 100%; width: 100%;"/>
+            <ui:Instance name="prayers-panel" template="PrayersPanel" picking-mode="Ignore" class="hidden" style="height: 100%; width: 100%;"/>
+            <ui:Instance name="quests-panel" template="QuestsPanel" picking-mode="Ignore" class="hidden" style="height: 100%; width: 100%;"/>
+            <ui:Instance name="settings-panel" template="SettingsPanel" picking-mode="Ignore" class="hidden" style="height: 100%; width: 100%;"/>
+            <ui:Instance name="spellbook-panel" template="SpellbookPanel" picking-mode="Ignore" class="hidden" style="height: 100%; width: 100%;"/>
+            <ui:Instance name="stats-panel" template="StatsPanel" picking-mode="Ignore" class="hidden" style="height: 100%; width: 100%;"/>
+            <ui:Instance name="worn-equipment-panel" template="WornEquipmentPanel" picking-mode="Ignore" class="hidden" style="height: 100%; width: 100%;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="panel-button-container" style="flex-direction: row;">
+            <us:PanelButton name="attack-style-button" />
+            <us:PanelButton name="stats-button" />
+            <us:PanelButton name="quests-button" />
+            <us:PanelButton name="inventory-button" />
+            <us:PanelButton name="worn-equipment-button" />
+            <us:PanelButton name="prayers-button" />
+            <us:PanelButton name="spellbook-button" />
+            <us:PanelButton name="friends-button" />
+            <us:PanelButton name="account-button" />
+            <us:PanelButton name="grouping-button" />
+            <us:PanelButton name="settings-button" />
+            <us:PanelButton name="emotes-button" />
+            <us:PanelButton name="music-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="context-menu" style="visibility: hidden; translate: -50% 0;" picking-mode="Ignore" class="context-menu">
+        <ui:Label name="title" text="Choose Option"/>
+        <ui:VisualElement name="context-menu__content"/>
+    </ui:VisualElement>
+    <ui:VisualElement picking-mode="Ignore" name="chat-container" style="flex-grow: 1; position: absolute; left: 0; bottom: 0; width: 900px; height: 300px;"/>
+    <ui:VisualElement name="xp-drop-container" picking-mode="Ignore" class="hidden" style="flex-grow: 1; top: 0; right: 300px; width: 300px; height: 200px; position: absolute;">
+        <us:CurrentSkillXP name="current-skill-xp-template" picking-mode="Ignore" style="overflow: hidden; height: 55px;"/>
+    </ui:VisualElement>
+</ui:UXML>

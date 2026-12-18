@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5beac7a0d05a410dbc390309e9d565a1, type: 3}
+  m_Name: Player Context
+  m_EditorClassIdentifier: LlamAcademy.UnityScape::LlamAcademy.UnityScape.Player.PlayerContextSO
+  <Skills>k__BackingField: {fileID: 11400000, guid: 0e5c4c34f26e7384c8bac2e7ad1948c5, type: 2}
+  <Inventory>k__BackingField: {fileID: 11400000, guid: 6bc559743723a724aa3ee16213d4badb, type: 2}
+  <WornEquipment>k__BackingField: {fileID: 11400000, guid: a3204b22d54998c46b56df0683787082, type: 2}
+  <RunEnergy>k__BackingField: {fileID: 11400000, guid: 219cec386a17c0340b0208c4faa0107c, type: 2}
+  <SpecialAttackEnergy>k__BackingField: {fileID: 11400000, guid: 029a283be2db5c546815972801959270, type: 2}
+  <Hitpoints>k__BackingField: {fileID: 11400000, guid: e101ace155ca415cbf3ae1b8b80a8898, type: 2}

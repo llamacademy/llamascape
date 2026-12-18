@@ -1,0 +1,6 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Components/Hitsplat.uss?fileID=7433441132597879392&amp;guid=48211227ed29dd34aaa476abac28034c&amp;type=3#Hitsplat"/>
+    <ui:VisualElement picking-mode="Ignore" name="background" class="hitsplat" style="background-image: url(&quot;project://database/Assets/LlamAcademy/LlamaScape/Sprites/Hitsplat.png?fileID=2800000&amp;guid=7b32bea8db393f54789d3d1f0af857ec&amp;type=3#Hitsplat&quot;);">
+        <ui:Label text="0" picking-mode="Ignore"/>
+    </ui:VisualElement>
+</ui:UXML>

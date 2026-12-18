@@ -1,0 +1,34 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements"
+         xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="True">
+    <Style
+        src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/Editor/Editor%20Styles.uss?fileID=7433441132597879392&amp;guid=2c82bc384923a6c4fa5d949a85d1a9cb&amp;type=3#Editor Styles" />
+    <ui:VisualElement class="row flex justify-between text-lg font-bold">
+        <ui:Label text="Item Id:" /> <ui:Label name="id" binding-path="&lt;Id&gt;k__BackingField" />
+    </ui:VisualElement>
+    <uie:PropertyField label="Name" name="name" binding-path="&lt;Name&gt;k__BackingField" />
+    <ui:VisualElement class="row flex justify-between">
+        <uie:PropertyField type="LlamAcademy.LlamaScape.Items" label="Item Type" class="grow" name="item-type" binding-path="&lt;ItemType&gt;k__BackingField" />
+        <ui:Button name="new-item-type" text="New" />
+    </ui:VisualElement>
+    <ui:VisualElement class="flex col hidden" name="new-item-type-container">
+        <ui:VisualElement class="flex row">
+            <ui:TextField class="grow" name="item-type-name" placeholder-text="New Item Type" />
+            <ui:Button name="create-new-item-type" text="Create" />
+        </ui:VisualElement>
+        <ui:Label name="item-type-error" class="text-error-red" />
+    </ui:VisualElement>
+    <uie:PropertyField class="" label="Is Stackable" name="is-stackable" binding-path="&lt;IsStackable&gt;k__BackingField" />
+    <uie:PropertyField class="" label="Count" name="count" binding-path="&lt;Count&gt;k__BackingField" />
+
+    <uie:PropertyField label="Stack Count Maps" name="stack-count-maps" binding-path="&lt;StackCountMaps&gt;k__BackingField" />
+    <uie:PropertyField label="Is Droppable" name="is-droppable" binding-path="&lt;IsDroppable&gt;k__BackingField" />
+    <uie:PropertyField label="Equip Slot" name="equip-slot" binding-path="&lt;EquipSlot&gt;k__BackingField" />
+    <uie:PropertyField label="Gold Value" name="gold-value" binding-path="&lt;GoldValue&gt;k__BackingField" />
+    <uie:PropertyField label="Gather Experience" name="gather-experience" binding-path="&lt;GatherExperience>__BackingField" />
+    <uie:PropertyField label="Context Actions" name="context-actions" binding-path="ContextActions" />
+    <uie:PropertyField label="Worn Context Actions" name="worn-context-actions" binding-path="WornContextActions" />
+    <uie:PropertyField label="Examine Text" name="examine-text" binding-path="&lt;ExamineText&gt;k__BackingField" />
+    <ui:VisualElement name="display-sprite" />
+    <ui:VisualElement name="ground-prefab" />
+</ui:UXML>

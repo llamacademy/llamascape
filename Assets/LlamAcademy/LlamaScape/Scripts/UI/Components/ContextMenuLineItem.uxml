@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="/Assets/LlamAcademy/LlamaScape/Scripts/UI/Components/ContextMenuLineItem.uss"/>
+    <ui:Label text="" data-source-type="LlamAcademy.LlamaScape.UI.ContextAction, Assembly-CSharp" data-source-path="">
+        <Bindings>
+            <ui:DataBinding property="text" data-source-path="Text" binding-mode="ToTarget"/>
+        </Bindings>
+    </ui:Label>
+</ui:UXML>

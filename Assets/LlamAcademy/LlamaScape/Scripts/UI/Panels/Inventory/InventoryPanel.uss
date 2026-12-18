@@ -1,0 +1,33 @@
+﻿.inventory-wrapper {
+    padding: 10px 22.5px;
+}
+.row {
+    flex-direction: row;
+    height: 67px;
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+.row > * {
+    height: 67px;
+    width: 67px;
+    border-width: 1px;
+    border-color: transparent;
+    background-color: transparent;
+}
+
+.row > *:hover {
+    border-color: rgba(50, 50, 50, 0.5);
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+#context-menu {
+    position: absolute;
+}
+
+.virtual-item {
+    height: 67px;
+    width: 67px;
+    opacity: 0.75;
+    position: absolute;
+}

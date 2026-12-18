@@ -1,0 +1,23 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="/Assets/LlamAcademy/LlamaScape/Scripts/UI/Components/SkillDisplay.uss"/>
+    <ui:VisualElement name="skill-root" data-source-type="LlamAcademy.LlamaScape.Player.Skills.SkillSO, Assembly-CSharp" class="row skill">
+        <ui:VisualElement name="icon">
+            <Bindings>
+                <ui:DataBinding property="style.backgroundImage" data-source-path="_Icon_k__BackingField" binding-mode="ToTarget" source-to-ui-converters="Skill SO Converter"/>
+            </Bindings>
+        </ui:VisualElement>
+        <ui:VisualElement name="level-display" class="col">
+            <ui:Label name="current-level" text="1">
+                <Bindings>
+                    <ui:DataBinding property="text" binding-mode="ToTarget" data-source-path="_CurrentLevel_k__BackingField" source-to-ui-converters="Skill SO Converter"/>
+                </Bindings>
+            </ui:Label>
+            <ui:VisualElement name="divider" picking-mode="Ignore"/>
+            <ui:Label name="max-level" text="99">
+                <Bindings>
+                    <ui:DataBinding property="text" binding-mode="ToTarget" data-source-path="_CurrentLevel_k__BackingField" source-to-ui-converters="Skill SO Converter"/>
+                </Bindings>
+            </ui:Label>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

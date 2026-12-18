@@ -1,0 +1,13 @@
+<ui:UXML xmlns:us="LlamAcademy.LlamaScape.UI.Components" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Minimap/Minimap%20Styles.uss?fileID=7433441132597879392&amp;guid=76c3d8e65b8f5674da8defa6f46b688b&amp;type=3#Minimap Styles"/>
+    <ui:VisualElement>
+        <ui:VisualElement name="minimap-visualization"/>
+        <ui:VisualElement name="compass-container">
+            <ui:VisualElement name="compass"/>
+        </ui:VisualElement>
+        <us:StatOrb name="health-container" class="stat-orb--hitpoints" />
+        <us:StatOrb name="prayer-container" />
+        <us:StatOrb name="run-energy-container" class="stat-orb--run-energy" />
+        <us:StatOrb name="special-attack-container" />
+    </ui:VisualElement>
+</ui:UXML>

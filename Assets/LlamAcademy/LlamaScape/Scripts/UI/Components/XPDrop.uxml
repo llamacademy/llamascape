@@ -1,0 +1,10 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="xp-drop" data-source-type="LlamAcademy.LlamaScape.Player.Skills.SkillSO, Assembly-CSharp" class="row" style="flex-grow: 1;">
+        <ui:VisualElement name="icon" style="flex-grow: 0; width: 25px; height: 25px; flex-shrink: 0;">
+            <Bindings>
+                <ui:DataBinding property="style.backgroundImage" data-source-path="_Icon_k__BackingField" binding-mode="ToTarget" source-to-ui-converters="Skill SO Converter"/>
+            </Bindings>
+        </ui:VisualElement>
+        <ui:Label text="Label" name="label" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-left: 10px; padding-top: 0; padding-right: 0; padding-bottom: 0;"/>
+    </ui:VisualElement>
+</ui:UXML>

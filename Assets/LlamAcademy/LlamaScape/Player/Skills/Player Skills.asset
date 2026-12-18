@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bb7c24b84e34a10b2cb4bdb7d1e9a06, type: 3}
+  m_Name: Player Skills
+  m_EditorClassIdentifier: Assembly-CSharp::LlamAcademy.OSRS.Player.Skills.SkillsSO
+  <Health>k__BackingField: {fileID: 11400000, guid: 6a65c531c9219134688f4c9f3f70047e, type: 2}
+  <Attack>k__BackingField: {fileID: 11400000, guid: 075d7c99ae219904c9d6674de4bf4d1e, type: 2}
+  <Defense>k__BackingField: {fileID: 11400000, guid: 3ec033235a6f8cf49993a7e4cdf6bff7, type: 2}
+  <Strength>k__BackingField: {fileID: 11400000, guid: 24aebba44be38ff46b0c34b604829dbf, type: 2}
+  <Ranged>k__BackingField: {fileID: 11400000, guid: 2a5119a3a122c834f9bbed0025e0506f, type: 2}
+  <Prayer>k__BackingField: {fileID: 11400000, guid: ab541a577916ff147916141ee7a9dd1d, type: 2}
+  <Magic>k__BackingField: {fileID: 11400000, guid: d805aee33096ea64485c7c3843cc135b, type: 2}
+  <Runecrafting>k__BackingField: {fileID: 11400000, guid: eeacb2be4dd48a94eaa990f4e3961812, type: 2}
+  <Construction>k__BackingField: {fileID: 11400000, guid: 9a312ae337d012648bf3b17489ce33ce, type: 2}
+  <Agility>k__BackingField: {fileID: 11400000, guid: d0b92377970aa2b40984962b194f6d8a, type: 2}
+  <Herblore>k__BackingField: {fileID: 11400000, guid: 02aa3d4a704f76840a16a930d32ea78f, type: 2}
+  <Thieving>k__BackingField: {fileID: 11400000, guid: 2857bb518f11f3440bfd997c606e165b, type: 2}
+  <Crafting>k__BackingField: {fileID: 11400000, guid: da6d1fb30aeb7174f88af0d9a30d1b97, type: 2}
+  <Fletching>k__BackingField: {fileID: 11400000, guid: a964b4045ec50f4479819f6644877578, type: 2}
+  <Slayer>k__BackingField: {fileID: 11400000, guid: 122b9a885e444cf49aade7946cad1089, type: 2}
+  <Hunter>k__BackingField: {fileID: 11400000, guid: 879d0a31fa1cbc749ac8ffe82acdf2b2, type: 2}
+  <Mining>k__BackingField: {fileID: 11400000, guid: 5b4dd25369ca0d34a99de88f15656260, type: 2}
+  <Smithing>k__BackingField: {fileID: 11400000, guid: aed71458aa73d5344b1844c0175367b6, type: 2}
+  <Fishing>k__BackingField: {fileID: 11400000, guid: b9be2b8ccf2d9c34a8bc3ba2be864920, type: 2}
+  <Cooking>k__BackingField: {fileID: 11400000, guid: f654415d02bdb4347bde3d0c849182f2, type: 2}
+  <Firemaking>k__BackingField: {fileID: 11400000, guid: f6793153669393d45ab3e1e7991f691f, type: 2}
+  <Woodcutting>k__BackingField: {fileID: 11400000, guid: 4eebbff348f7c5446bdbfafefb3054d6, type: 2}
+  <Farming>k__BackingField: {fileID: 11400000, guid: 7c136327219571b46ba022cf62a0d643, type: 2}
+  <Sailing>k__BackingField: {fileID: 11400000, guid: e8c99e1592f379c4a8bad809118a137b, type: 2}

@@ -1,0 +1,127 @@
+* {
+    -unity-font-definition: url("/Assets/Resources/Fonts & Materials/runescape_uf SDF.asset");
+    font-size: 32px;
+    color: yellow;
+    text-shadow: 1px 1px black;
+}
+
+.click-indicator {
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    position: absolute;
+}
+
+.hidden {
+    display: none;
+}
+
+#panel-display {
+    border-width: 3px;
+    border-color: rgb(110, 90, 74); /*#6E5A4A*/
+    background-color: rgb(120, 100, 81);  /*#786450*/
+    width: 325px;
+    height: 500px;
+    align-self: flex-end;
+}
+
+.context-menu {
+    border-color: rgb(110, 90, 74); /*#6E5A4A*/
+    background-color: rgb(120, 100, 81); /*#786450*/
+    padding: 5px;
+    border-width: 2px;
+    flex-grow: 0;
+    flex-shrink: 1;
+    position: absolute;
+}
+
+.context-menu #title {
+    background-color: #333333;
+    color: rgb(120, 100, 81); /*#786450*/
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.flex {
+    display: flex;
+}
+
+.row {
+    flex-direction: row;
+}
+
+.col {
+    flex-direction: column;
+}
+
+.shrink {
+    flex-shrink: 1;
+}
+
+.grow {
+    flex-grow: 1;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.self-center {
+    align-self: center;
+}
+
+.w-full {
+    width: 100%;
+}
+
+.px-6 {
+    padding-left: 6px;
+    padding-right: 6px;
+}
+.mx-6 {
+    margin-left: 6px;
+    margin-right: 6px;
+}
+.mx-8 {
+    margin-left: 8px;
+    margin-right: 8px;
+}
+.px-12 {
+    padding-left: 12px;
+    padding-right: 12px;
+}
+.mx-12 {
+    margin-left: 12px;
+    margin-right: 12px;
+}
+.py-6 {
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.py-12 {
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.xp-drop-container {
+    position: absolute;
+    width: 300px;
+    height: 25px;
+    translate: 0 0;
+    top: 200px;
+    right: 0;
+    transition: translate 1.2s linear;
+}
+
+.move-up-animation {
+    translate: 0 -200px;
+}

@@ -1,0 +1,55 @@
+<ui:UXML xmlns:us="LlamAcademy.LlamaScape.UI.Components" xmlns:ui="UnityEngine.UIElements"
+         xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="False">
+    <Style
+        src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Stats/StatsPanel.uss?fileID=7433441132597879392&amp;guid=ea3f0444721e4a6ca9ad3119b78a4c67&amp;type=3#StatsPanel" />
+    <ui:VisualElement>
+        <ui:VisualElement name="row-1" class="row">
+            <us:SkillDisplay name="attack" class="skill" />
+            <us:SkillDisplay name="health" class="skill" />
+            <us:SkillDisplay name="mining" class="skill" />
+        </ui:VisualElement>
+        <ui:VisualElement name="row-2" class="row">
+            <us:SkillDisplay name="strength" class="skill" />
+            <us:SkillDisplay name="agility" class="skill" />
+            <us:SkillDisplay name="smithing" class="skill" />
+        </ui:VisualElement>
+        <ui:VisualElement name="row-3" class="row">
+            <us:SkillDisplay name="defense" class="skill" />
+            <us:SkillDisplay name="herblore" class="skill" />
+            <us:SkillDisplay name="fishing" class="skill" />
+        </ui:VisualElement>
+        <ui:VisualElement name="row-4" class="row">
+            <us:SkillDisplay name="ranged" class="skill" />
+            <us:SkillDisplay name="thieving" class="skill" />
+            <us:SkillDisplay name="cooking" class="skill" />
+        </ui:VisualElement>
+        <ui:VisualElement name="row-5" class="row">
+            <us:SkillDisplay name="prayer" class="skill" />
+            <us:SkillDisplay name="crafting" class="skill" />
+            <us:SkillDisplay name="firemaking" class="skill" />
+        </ui:VisualElement>
+        <ui:VisualElement name="row-6" class="row">
+            <us:SkillDisplay name="magic" class="skill" />
+            <us:SkillDisplay name="fletching" class="skill" />
+            <us:SkillDisplay name="woodcutting" class="skill" />
+        </ui:VisualElement>
+        <ui:VisualElement name="row-7" class="row">
+            <us:SkillDisplay name="runecrafting" class="skill" />
+            <us:SkillDisplay name="slayer" class="skill" />
+            <us:SkillDisplay name="farming" class="skill" />
+        </ui:VisualElement>
+        <ui:VisualElement name="row-8" class="row">
+            <us:SkillDisplay name="construction" class="skill" />
+            <us:SkillDisplay name="hunter" class="skill" />
+            <us:SkillDisplay name="sailing" class="skill" />
+        </ui:VisualElement>
+        <ui:Label name="total-level" text="Total Level: 100"
+                  data-source-type="LlamAcademy.LlamaScape.Player.Skills.SkillsSO, Assembly-CSharp">
+            <Bindings>
+                <ui:DataBinding property="text" binding-mode="ToTarget"
+                                source-to-ui-converters="Skills Total Level Converter" />
+            </Bindings>
+        </ui:Label>
+    </ui:VisualElement>
+</ui:UXML>

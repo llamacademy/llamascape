@@ -1,0 +1,30 @@
+<ui:UXML xmlns:us="LlamAcademy.LlamaScape.UI.Components" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Components/StatOrb.uss?fileID=7433441132597879392&amp;guid=34d2bf14d7935d147be776f1c4684a59&amp;type=3#StatOrb"/>
+    <ui:VisualElement style="flex-direction: row;" picking-mode="Ignore">
+        <ui:VisualElement name="text-container" picking-mode="Ignore">
+            <ui:Label text="100" name="text" style="font-size: 22px;">
+                <Bindings>
+                    <ui:DataBinding property="style.color" binding-mode="ToTarget"
+                                    source-to-ui-converters="Orb Converters" data-source-path="_Percent_k__BackingField"/>
+                    <ui:DataBinding property="text" binding-mode="ToTarget" 
+                                    source-to-ui-converters="Orb Converters" data-source-path="_Value_k__BackingField"/>
+                </Bindings>
+            </ui:Label>
+        </ui:VisualElement>
+        <ui:VisualElement name="orb">
+            <ui:VisualElement name="fill" picking-mode="Ignore">
+                <Bindings>
+                    <ui:DataBinding property="style.height" binding-mode="ToTarget"
+                                    source-to-ui-converters="Orb Converters" data-source-path="_Percent_k__BackingField"/>
+                </Bindings>
+            </ui:VisualElement>
+            <ui:VisualElement name="icon" picking-mode="Ignore" />
+            <us:RadialBorder name="radial-fill" picking-mode="Ignore">
+                <Bindings>
+                    <ui:DataBinding property="Progress" binding-mode="ToTarget"
+                                    data-source-path="_RegenerationProgress_k__BackingField"/>
+                </Bindings>
+            </us:RadialBorder>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

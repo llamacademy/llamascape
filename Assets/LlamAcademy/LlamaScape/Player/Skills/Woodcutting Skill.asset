@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbbbf748fe9ece14aa9af7e07423d8cb, type: 3}
+  m_Name: Woodcutting Skill
+  m_EditorClassIdentifier: Assembly-CSharp::LlamAcademy.OSRS.Player.Woodcutting
+  <Icon>k__BackingField: {fileID: 21300000, guid: 077f5e066d689a3458bd37ab4d92d8d2, type: 3}
+  <CurrentExperience>k__BackingField: 107
+  <PercentageToNextLevel>k__BackingField: 0.27173913
+  <NextLevelExperience>k__BackingField: 174
+  <CurrentLevel>k__BackingField: 2
+  Verbs:
+  - {fileID: 11400000, guid: 4005c5010030413ba9555e66ec50be30, type: 2}
+  RequiredItems:
+  - {fileID: 11400000, guid: e90ec6e150d71204ebc0254862551755, type: 2}

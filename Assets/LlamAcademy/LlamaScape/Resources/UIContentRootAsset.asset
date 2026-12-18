@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f4cf6b4a30d4684a115df6bf03a1af5, type: 3}
+  m_Name: UIContentRootAsset
+  m_EditorClassIdentifier: LlamAcademy.UnityScape::LlamAcademy.UnityScape.UI.UIContentRootAsset
+  <ContextMenuLineItem>k__BackingField:
+    Asset: {fileID: 9197481963319205126, guid: 814362cde5685d2479aa091e7f242a18, type: 3}
+  <CurrentSkillXP>k__BackingField:
+    Asset: {fileID: 9197481963319205126, guid: 3c526f95e6005fc40b55bd4d6d97d3f4, type: 3}
+  <HealthBar>k__BackingField:
+    Asset: {fileID: 9197481963319205126, guid: 0f84e14f5deb76bfb2b7de47fe02e3b1, type: 3}
+  <Hitsplat>k__BackingField:
+    Asset: {fileID: 9197481963319205126, guid: bcaaffc92fa209344b57f2e0f1189702, type: 3}
+  <InventoryItem>k__BackingField:
+    Asset: {fileID: 9197481963319205126, guid: fcc1d3b12217e7d44b2b4bb9c080a55d, type: 3}
+  <PanelButton>k__BackingField:
+    Asset: {fileID: 9197481963319205126, guid: 5e3a467afc475324da15456225952b10, type: 3}
+  <SkillDisplay>k__BackingField:
+    Asset: {fileID: 9197481963319205126, guid: 1828d0866c23453da70f365fe39487b7, type: 3}
+  <StatOrb>k__BackingField:
+    Asset: {fileID: 9197481963319205126, guid: 159a7c0c6f4f5b3478003c4ebef4e517, type: 3}
+  <XPDrop>k__BackingField:
+    Asset: {fileID: 9197481963319205126, guid: f0a9562a0c0fa0f4298476829c2579d3, type: 3}

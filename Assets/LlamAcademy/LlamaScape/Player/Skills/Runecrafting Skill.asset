@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b52e9f04327405d9e57f7f10a402831, type: 3}
+  m_Name: Runecrafting Skill
+  m_EditorClassIdentifier: Assembly-CSharp::LlamAcademy.OSRS.Player.Skills.Runecrafting
+  TickRate: 1
+  <Icon>k__BackingField: {fileID: 21300000, guid: 1a2c8df41b5e407449901242f514e4f1, type: 3}
+  <AnimationParameter>k__BackingField: 
+  <CurrentExperience>k__BackingField: 0
+  <PercentageToNextLevel>k__BackingField: 0
+  <NextLevelExperience>k__BackingField: 82
+  <CurrentLevel>k__BackingField: 1

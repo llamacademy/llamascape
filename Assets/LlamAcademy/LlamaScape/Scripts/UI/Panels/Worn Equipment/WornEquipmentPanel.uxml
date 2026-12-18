@@ -1,0 +1,84 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/LlamAcademy/LlamaScape/Scripts/UI/Panels/Worn%20Equipment/WornEquipment.uss?fileID=7433441132597879392&amp;guid=ac7e1d8303f149ba98cc9f86bc8c2ccd&amp;type=3#WornEquipment"/>
+    <ui:VisualElement class="flex col grow py-12">
+        <ui:VisualElement class="flex row justify-center py-6">
+            <ui:VisualElement name="helmet" class="equipment-slot empty">
+                <Bindings>
+                    <LlamAcademy.LlamaScape.Items.Bindings.ItemCountSpriteBinding property="style.backgroundImage" update-trigger="OnSourceChanged"/>
+                </Bindings>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="flex row justify-center py-6">
+            <ui:VisualElement name="cape" class="equipment-slot empty mx-6">
+                <Bindings>
+                    <LlamAcademy.LlamaScape.Items.Bindings.ItemCountSpriteBinding property="style.backgroundImage" update-trigger="OnSourceChanged"/>
+                </Bindings>
+            </ui:VisualElement>
+            <ui:VisualElement name="amulet" class="equipment-slot empty mx-6">
+                <Bindings>
+                    <LlamAcademy.LlamaScape.Items.Bindings.ItemCountSpriteBinding property="style.backgroundImage" update-trigger="OnSourceChanged"/>
+                </Bindings>
+            </ui:VisualElement>
+            <ui:VisualElement name="ammo" class="equipment-slot empty mx-6">
+                <ui:Label text="1" name="ammo-count" class="hidden" style="margin: 0; padding: 0 5px;" picking-mode="Ignore">
+                    <Bindings>
+                        <ui:DataBinding property="text" data-source-path="_Count_k__BackingField" binding-mode="ToTarget"/>
+                    </Bindings>
+                </ui:Label>
+                <Bindings>
+                    <LlamAcademy.LlamaScape.Items.Bindings.ItemCountSpriteBinding property="style.backgroundImage" update-trigger="OnSourceChanged"/>
+                </Bindings>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="flex row justify-center py-6">
+            <ui:VisualElement name="weapon" class="equipment-slot empty mx-12" >
+                <Bindings>
+                    <LlamAcademy.LlamaScape.Items.Bindings.ItemCountSpriteBinding property="style.backgroundImage" update-trigger="OnSourceChanged"/>
+                </Bindings>
+            </ui:VisualElement>
+            <ui:VisualElement name="chest" class="equipment-slot empty mx-12" >
+                <Bindings>
+                    <LlamAcademy.LlamaScape.Items.Bindings.ItemCountSpriteBinding property="style.backgroundImage" update-trigger="OnSourceChanged"/>
+                </Bindings>
+            </ui:VisualElement>
+            <ui:VisualElement name="shield" class="equipment-slot empty mx-12" >
+                <Bindings>
+                    <LlamAcademy.LlamaScape.Items.Bindings.ItemCountSpriteBinding property="style.backgroundImage" update-trigger="OnSourceChanged"/>
+                </Bindings>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="flex row justify-center py-6">
+            <ui:VisualElement name="legs" class="equipment-slot empty" >
+                <Bindings>
+                    <LlamAcademy.LlamaScape.Items.Bindings.ItemCountSpriteBinding property="style.backgroundImage" update-trigger="OnSourceChanged"/>
+                </Bindings>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="flex row justify-center py-6">
+            <ui:VisualElement name="hands" class="equipment-slot empty mx-12" >
+                <Bindings>
+                    <LlamAcademy.LlamaScape.Items.Bindings.ItemCountSpriteBinding property="style.backgroundImage" update-trigger="OnSourceChanged"/>
+                </Bindings>
+            </ui:VisualElement>
+            <ui:VisualElement name="feet" class="equipment-slot empty mx-12" >
+                <Bindings>
+                    <LlamAcademy.LlamaScape.Items.Bindings.ItemCountSpriteBinding property="style.backgroundImage" update-trigger="OnSourceChanged"/>
+                </Bindings>
+            </ui:VisualElement>
+            <ui:VisualElement name="ring" class="equipment-slot empty mx-12" >
+                <Bindings>
+                    <LlamAcademy.LlamaScape.Items.Bindings.ItemCountSpriteBinding property="style.backgroundImage" update-trigger="OnSourceChanged"/>
+                </Bindings>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="flex row justify-center py-12">
+            <ui:Button name="equip-character" class="worn-equipment__button mx-6"/>
+            <ui:Button name="guide-prices" class="worn-equipment__button mx-6"/>
+            <ui:Button name="keep-on-death" class="worn-equipment__button mx-6"/>
+            <ui:Button name="call-follower" class="worn-equipment__button mx-6" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="worn-equipment-panel__context-menu" class="context-menu" picking-mode="Ignore" style="visibility: hidden; translate: -50% -100%;">
+        <ui:Label picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

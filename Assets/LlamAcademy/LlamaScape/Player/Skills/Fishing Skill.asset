@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 449107c5e2ab40129d0f67e62fcd2504, type: 3}
+  m_Name: Fishing Skill
+  m_EditorClassIdentifier: Assembly-CSharp::LlamAcademy.OSRS.Player.Skills.Fishing
+  TickRate: 1
+  <Icon>k__BackingField: {fileID: 21300000, guid: 79f58e732a4d141478c677c473ae4aad, type: 3}
+  <AnimationParameter>k__BackingField: 
+  <CurrentExperience>k__BackingField: 0
+  <PercentageToNextLevel>k__BackingField: 0
+  <NextLevelExperience>k__BackingField: 82
+  <CurrentLevel>k__BackingField: 1
+  RequiredItems: []

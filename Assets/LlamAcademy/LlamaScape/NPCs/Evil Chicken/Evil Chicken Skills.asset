@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bb7c24b84e34a10b2cb4bdb7d1e9a06, type: 3}
+  m_Name: Evil Chicken Skills
+  m_EditorClassIdentifier: Assembly-CSharp::LlamAcademy.OSRS.Player.Skills.SkillsSO
+  <Health>k__BackingField: {fileID: 11400000, guid: 06a2da3b238c48148a10d1b70cc8f8ec, type: 2}
+  <Attack>k__BackingField: {fileID: 11400000, guid: 1fed16379e1146947a0e5c01e0217573, type: 2}
+  <Defense>k__BackingField: {fileID: 11400000, guid: bbf92de3a64caa241b8d5cc4e3e3507d, type: 2}
+  <Strength>k__BackingField: {fileID: 11400000, guid: 8e8224698b44b2945ad952f88b1466f2, type: 2}
+  <Ranged>k__BackingField: {fileID: 11400000, guid: d55ec1ed72316fb4c9d957c241c8e27a, type: 2}
+  <Prayer>k__BackingField: {fileID: 0}
+  <Magic>k__BackingField: {fileID: 11400000, guid: 1a13fd0b8a18a2e4fb71eb17dd68c88f, type: 2}
+  <Runecrafting>k__BackingField: {fileID: 0}
+  <Construction>k__BackingField: {fileID: 0}
+  <Agility>k__BackingField: {fileID: 0}
+  <Herblore>k__BackingField: {fileID: 0}
+  <Thieving>k__BackingField: {fileID: 0}
+  <Crafting>k__BackingField: {fileID: 0}
+  <Fletching>k__BackingField: {fileID: 0}
+  <Slayer>k__BackingField: {fileID: 0}
+  <Hunter>k__BackingField: {fileID: 0}
+  <Mining>k__BackingField: {fileID: 0}
+  <Smithing>k__BackingField: {fileID: 0}
+  <Fishing>k__BackingField: {fileID: 0}
+  <Cooking>k__BackingField: {fileID: 0}
+  <Firemaking>k__BackingField: {fileID: 0}
+  <Woodcutting>k__BackingField: {fileID: 0}
+  <Farming>k__BackingField: {fileID: 0}
+  <Sailing>k__BackingField: {fileID: 0}

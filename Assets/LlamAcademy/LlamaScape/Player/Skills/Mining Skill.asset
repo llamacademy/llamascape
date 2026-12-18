@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e0db9e6a7d345a4aa75e0b2e716e921, type: 3}
+  m_Name: Mining Skill
+  m_EditorClassIdentifier: Assembly-CSharp::LlamAcademy.OSRS.Player.Skills.Mining
+  TickRate: 1
+  <Icon>k__BackingField: {fileID: 21300000, guid: aa8fa20837202344aad0095517d53bc4, type: 3}
+  <AnimationParameter>k__BackingField: 
+  <CurrentExperience>k__BackingField: 0
+  <PercentageToNextLevel>k__BackingField: 0
+  <NextLevelExperience>k__BackingField: 82
+  <CurrentLevel>k__BackingField: 1
+  RequiredItems: []

@@ -1,0 +1,28 @@
+Hitsplat {
+    flex-shrink: 1;
+    position: absolute;
+    flex-grow: 0;
+}
+
+.hitsplat {
+    width: 48px;
+    height: 48px;
+}
+
+.hitsplat > Label {
+    color: white;
+    height: 100%;
+    width: 100%;
+    -unity-text-align: middle-center;
+    padding: 0;
+    margin: 0;
+    font-size: 24px;
+}
+
+.no-damage {
+    -unity-background-image-tint-color: blue;
+}
+
+.damage-taken {
+    -unity-background-image-tint-color: darkred;
+}

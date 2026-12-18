@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb168c21bb5ca894d9d9359cc8016103, type: 3}
+  m_Name: Evil Chicken Attack
+  m_EditorClassIdentifier: LlamAcademy.UnityScape::LlamAcademy.UnityScape.NPC.NPCAttackSO
+  <CombatStyle>k__BackingField: 2
+  <MeleeAttackType>k__BackingField: 2
+  <AttackRange>k__BackingField: 10
+  <AttackSpeed>k__BackingField: 4
+  <MaxHit>k__BackingField: 21
+  <AttackAnimationParameter>k__BackingField: Attack
+  <Projectile>k__BackingField: {fileID: 2207433079493047057, guid: 1287a610ef1b135439a0086199904595, type: 3}
+  <ProjectileMoveSpeed>k__BackingField: 3

@@ -1,0 +1,38 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements"
+         noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="False">
+    <Style
+        src="/Assets/LlamAcademy/LlamaScape/Scripts/UI/Components/CurrentSkillXP.uss" />
+    <ui:VisualElement name="current-skill-xp" picking-mode="Ignore" focusable="true"
+                      style="flex-grow: 1; height: 50px; top: 0; position: absolute; width: 100%; background-color: #786450">
+        <ui:VisualElement name="skill-icon" picking-mode="Ignore">
+            <Bindings>
+                <ui:DataBinding property="style.backgroundImage" source-to-ui-converters="Skill SO Converter"
+                                data-source-path="_Icon_k__BackingField"
+                                binding-mode="ToTarget" />
+            </Bindings>
+        </ui:VisualElement>
+        <ui:Label text="8,827,351" name="current-xp" picking-mode="Ignore">
+            <Bindings>
+                <ui:DataBinding property="text" data-source-path="_CurrentExperience_k__BackingField"
+                                data-source-type="LlamAcademy.LlamaScape.Player.Skills.SkillSO, Assembly-CSharp"
+                                source-to-ui-converters="Skill SO Converter"
+                                binding-mode="ToTarget" />
+            </Bindings>
+        </ui:Label>
+        <ui:VisualElement name="progress-bar"
+                          style="flex-grow: 0; height: 10px; bottom: 0; flex-shrink: 0; padding-top: 1px; padding-right: 1px; padding-bottom: 1px; padding-left: 1px; margin-left: 2px; margin-right: 2px;">
+            <ui:VisualElement name="progress-bar-fill"
+                              style="flex-grow: 0; height: 100%; padding-top: 0; margin-top: 0; margin-bottom: 0; margin-left: 0; margin-right: 0; width: 10%; flex-shrink: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">
+                <Bindings>
+                    <ui:DataBinding property="style.backgroundColor"
+                                    data-source-path="_PercentageToNextLevel_k__BackingField"
+                                    binding-mode="ToTarget" source-to-ui-converters="Skill SO Converter" />
+                    <ui:DataBinding property="style.width"
+                                    data-source-path="_PercentageToNextLevel_k__BackingField"
+                                    binding-mode="ToTarget" source-to-ui-converters="Skill SO Converter" />
+                </Bindings>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
